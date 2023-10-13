@@ -5,6 +5,6 @@ You must download the ZIP, and then you must extract it into a new folder, or el
 
 Once you have extracted, go to folder dist -> main -> then double-click main.exe
 
-The EXE may not be in your install, because it may have been denied by windows defender. If this is the case, you will first need to unflag, then redownload. Go to [Unflag Windows Defender](wiki/unflag-windows-defender) to learn how to unflag.
+The EXE may not be in your install, because it may have been denied by windows defender. If this is the case, you will first need to unflag, then redownload. Go to [Unflag Windows Defender](/STABLESPythonGUI/wiki/unflag-windows-defender) to learn how to unflag.
 
 
