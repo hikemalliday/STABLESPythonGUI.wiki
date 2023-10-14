@@ -4,7 +4,7 @@
 
 [How to use](/wiki/how_to_use)
 
-[Unflag in Windows Defender](/wiki/unflag-windows-defender)
+[Unflag in Windows Defender](https://github.com/hikemalliday/STABLESPythonGUI/wiki/unflag-windows-defender)
 
 Tech Support:
 
