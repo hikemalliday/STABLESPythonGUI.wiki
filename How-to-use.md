@@ -11,6 +11,7 @@ Double click main.exe, inside of dist/main/main.exe. Go to File -> 'Set EQ Dir'.
 The app works by parsing /output inventory files, log files, and output spellbook files. You MUST create the inventory and spellbook files in a specific format:
 
 ' /output inventory <charname> ' For example, '/output inventory Grixus'
+![](https://cdn.discordapp.com/attachments/1162507378340679751/1162766622449217587/image.png?ex=653d21cd&is=652aaccd&hm=43610f6e37397cd181e31d4f9ce5eed772f77a2020a17367a44b13190fa64e31&)
 
 This creates an inventory dump file named 'Grixus'. You must then add characters to your app by using File -> 'New Character'. You must spell the char name correctly. It must match the output inventory file, or else the inventory parse WILL NOT WORK.
 
