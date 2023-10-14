@@ -4,6 +4,8 @@
 
 [How to use](/wiki/how_to_use)
 
+[Unflag in Windows Defender](/wiki/unflag-windows-defender)
+
 Tech Support:
 
 Add me on discord: USERNAME: grixus. USERID: 152914685430202369
