@@ -1,4 +1,4 @@
-# UPDATE
+### UPDATE
 I have sent in the EXE file to windows and they have unflagged it from Windows Defender. If it still becomes flagged, open up a CMD prompt as admin and complete these steps:
 
 1. Open command prompt as administrator and change directory to c:\Program Files\Windows Defender
