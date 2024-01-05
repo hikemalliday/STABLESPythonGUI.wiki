@@ -6,7 +6,7 @@ Go to file/set EQ dir:
 
 You must accurately set the EQ directory path.
 
-Start adding new characters:
+#### Start adding new characters:
 
 Go to file/New Character:
 
