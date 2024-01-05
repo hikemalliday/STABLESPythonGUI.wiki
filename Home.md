@@ -10,7 +10,7 @@
 
 Tech Support:
 
-Add me on discord: USERNAME: grixus. USERID: 152914685430202369
+[Contact me!](https://github.com/hikemalliday/STABLESPythonGUI/wiki/contact%E2%80%90me)
 
 
 
