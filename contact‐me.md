@@ -7,4 +7,5 @@ Discord:
     -ID: 152914685430202369
 
 Email:
-    -hikemalliday@gmail.com
+
+    hikemalliday@gmail.com
