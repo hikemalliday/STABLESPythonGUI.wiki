@@ -19,7 +19,7 @@ The only two required fields are 'Name' and 'Class' (as shown). Most, if not all
 You must now load in to your characters and create 'inventory' and 'spellbook' files:
 
 1. Load into a character
-2. Type /output inventory <charname>. EXAMPLE: /output inventory Grixus
+2. In Everquest, type /output inventory <charname>. EXAMPLE: /output inventory Grixus
 3. Type /output spellbook <charname>spells. EXAMPLE: /output inventory Grixusspells
 
 These commands create text files in the Everquest directory, with the file names being  'Grixus' and 'Grixusspells', in this example. You must adhere to this file naming schema for the program to work.
