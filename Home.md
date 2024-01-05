@@ -4,7 +4,7 @@
 
 [zip file/.exe file installation (alternative, can cause antivirus issues)](wiki/zip-file-installation)
 
-[How to use](/wiki/how_to_use)
+[How to use](https://github.com/hikemalliday/STABLESPythonGUI/wiki/how_to_use)
 
 [Unflag in Windows Defender](https://github.com/hikemalliday/STABLESPythonGUI/wiki/unflag-windows-defender)
 
