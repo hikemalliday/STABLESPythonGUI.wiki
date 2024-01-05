@@ -1,6 +1,6 @@
 # Welcome to the STABLESPythonGUI Wiki!
 
-[zip file/.exe file installation (can cause antivirus issues)](wiki/installation)
+[zip file/.exe file installation (can cause antivirus issues)](wiki/zip-file-installation)
 
 [How to use](/wiki/how_to_use)
 
