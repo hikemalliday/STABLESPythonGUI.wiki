@@ -1,6 +1,6 @@
 # Welcome to the STABLESPythonGUI Wiki!
 
-[Installation](wiki/installation)
+[zip file/.exe file installtion (can cause antivirus issues)](wiki/installation)
 
 [How to use](/wiki/how_to_use)
 
