@@ -14,4 +14,12 @@ Go to file/New Character:
 
 The only two required fields are 'Name' and 'Class' (as shown). Most, if not all of the parsing features will not work without this information. All of the other fields are completely optional, and are there mostly for my own personal use.
 
-Once your character names and classes are in the database, you can now use the parsing features. The app depends on the character names + character classes to know what to parse in your Everquest directory.
+#### Create output inventory and spellbook files
+
+You must now load in to your characters and create 'inventory' and 'spellbook' files:
+
+1. Load into a character
+2. Type /output inventory <charname>. EXAMPLE: /output inventory Grixus
+3. Type /output spellbook <charname>spells. EXAMPLE: /output inventory Grixusspells
+
+These commands create text files in the Everquest directory, with the file names being  'Grixus' and 'Grixusspells', in this example. You must adhere to this file naming schema for the program to work.
