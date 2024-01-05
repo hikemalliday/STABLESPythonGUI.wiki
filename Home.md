@@ -1,6 +1,8 @@
 # Welcome to the STABLESPythonGUI Wiki!
 
-#### DISCLAIMER: I realize that is probably considered bad practice to distribute an EXE file, but my user base are my guildmates who know and trust me, and since they are mostly computer illiterate, an EXE file is a good solution.
+#### DISCLAIMER: 
+
+I realize that is probably considered bad practice to distribute an EXE file, but my user base are my guildmates who know and trust me, and since they are mostly computer illiterate, an EXE file is a good solution.
 
 [standard installation (recommended)](wiki/standard-installation)
 
